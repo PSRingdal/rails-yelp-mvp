@@ -7,3 +7,38 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+
+Restaurant.create(
+  name: "Alain Ducasse at The Dorchester",
+  address: "The Dorchester, 53 Park Ln, London W1K 1QA",
+  phone_number: "+44 20 7629 8866",
+  category: "French"
+)
+
+Restaurant.create(
+  name: "Osteria Romana",
+  address: "3-4 Park Cl, London SW1X 7PQ",
+  phone_number: "+44 20 7584 5819",
+  category: "Italian"
+)
+
+Restaurant.create(
+  name: "Zuma",
+  address: "5 Raphael St, London SW7 1DL",
+  phone_number: "+44 20 7584 1010",
+  category: "Japanese"
+)
+
+Restaurant.create(
+  name: "Dishoom",
+  address: "7 Boundary St, London E2 7JE",
+  phone_number: "+44 20 7420 9324",
+  category: "Indian"
+)
+
+Restaurant.create(
+  name: "Hawksmoor Air Street",
+  address: "5A Air St, London W1J 0AD",
+  phone_number: "+44 20 7406 3980",
+  category: "Steakhouse"
+)
